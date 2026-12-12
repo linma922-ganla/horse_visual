@@ -55,3 +55,10 @@ python -m unittest discover -s tests -v
 
 - [ONNX Runtime Python API](https://onnxruntime.ai/docs/api/python/api_summary.html)
 - [Ultralytics 模型导出](https://docs.ultralytics.com/modes/export/)
+
+## 公开样图与图表
+
+- [马匹姿态样图](examples/public_horses)包含四张可复用照片，覆盖站立、奔跑和跳跃。[许可与来源清单](examples/public_horses/manifest.csv)记录各图的作者、来源和许可。
+- [图表](docs/figures)包含样图分布、推理流程、八个关键点的位置示意和一张本地推理结果。
+
+![站立样图的本地关键点推理结果](docs/figures/standing-inference.jpg)
