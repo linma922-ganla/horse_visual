@@ -1,0 +1,1 @@
+"""Local horse pose inference and visualization."""

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "horse-pose-cli"
+version = "0.1.0"
+description = "Local horse keypoint inference for images, videos, and webcams"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26,<3",
+    "opencv-python>=4.10,<5",
+    "onnxruntime>=1.20,<2",
+]
+
+[project.scripts]
+horse-pose = "horse_pose.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["horse_pose*"]
